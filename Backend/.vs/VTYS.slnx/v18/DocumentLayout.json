@@ -1,0 +1,568 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\dtos\\admindashboarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\dtos\\admindashboarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\db\\dbscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\db\\dbscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\controllers\\roomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\controllers\\roomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\controllers\\hotelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\controllers\\hotelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\dtos\\addcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\dtos\\addcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\dtos\\userprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\dtos\\userprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\dtos\\user\\usercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\dtos\\user\\usercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\dtos\\roomdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\dtos\\roomdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\dtos\\reservationlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\dtos\\reservationlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\controllers\\reservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\controllers\\reservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\dtos\\hotel\\hotelcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\dtos\\hotel\\hotelcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\models\\hotelmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\models\\hotelmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\controllers\\commentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\controllers\\commentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\dtos\\hoteldetailwithroomsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\dtos\\hoteldetailwithroomsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\dtos\\hotelroomdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\dtos\\hotelroomdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\dtos\\roomlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\dtos\\roomlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\dtos\\commentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\dtos\\commentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\dtos\\propertydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\dtos\\propertydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\dtos\\addroompropertydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\dtos\\addroompropertydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\dtos\\changepassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\dtos\\changepassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\dtos\\updateprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\dtos\\updateprofiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\dtos\\createreservationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\dtos\\createreservationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\dtos\\commentlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\dtos\\commentlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\dtos\\roomcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\dtos\\roomcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\dtos\\addpropfromroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\dtos\\addpropfromroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\models\\roommodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\models\\roommodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\db\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\db\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\models\\roomimagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\models\\roomimagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|c:\\users\\bat\u0131nay\\desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\vtys_api\\vtys\\vtys.webapi\\models\\hotelimagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D87CED97-BEBA-4709-9FC8-A08BF6507048}|VTYS.WebAPI\\VTYS.WebAPI.csproj|solutionrelative:vtys.webapi\\models\\hotelimagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RoomController.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Controllers\\RoomController.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\Controllers\\RoomController.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Controllers\\RoomController.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\Controllers\\RoomController.cs",
+              "ViewState": "AgIAAOcBAAAAAAAAAAAAAPkBAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T13:18:50.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAEQBAAAAAAAAAAAAACkBAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T13:13:22.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DbScript.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Db\\DbScript.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\Db\\DbScript.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Db\\DbScript.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\Db\\DbScript.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwAoAAAAqAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T17:04:00.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddCommentDto.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\AddCommentDto.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\DTOs\\AddCommentDto.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\AddCommentDto.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\DTOs\\AddCommentDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAASwAkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T14:38:06.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HotelController.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Controllers\\HotelController.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\Controllers\\HotelController.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Controllers\\HotelController.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\Controllers\\HotelController.cs",
+              "ViewState": "AgIAAGoBAAAAAAAAAAAuwH0BAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T13:20:02.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "VTYS.WebAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-05T05:10:37.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ReservationListDto.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\ReservationListDto.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\DTOs\\ReservationListDto.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\ReservationListDto.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\DTOs\\ReservationListDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T03:32:17.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAcwBwAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T00:17:10.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminDashboardDto.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\AdminDashboardDto.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\DTOs\\AdminDashboardDto.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\AdminDashboardDto.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\DTOs\\AdminDashboardDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T00:11:05.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserProfileDto.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\UserProfileDto.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\DTOs\\UserProfileDto.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\UserProfileDto.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\DTOs\\UserProfileDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAIAxwAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T05:10:16.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Program.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\Program.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAnwD8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T05:10:21.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RoomDetailDto.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\RoomDetailDto.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\DTOs\\RoomDetailDto.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\RoomDetailDto.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\DTOs\\RoomDetailDto.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAawAgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T04:20:56.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\User\\UserCreateDto.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\DTOs\\User\\UserCreateDto.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\User\\UserCreateDto.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\DTOs\\User\\UserCreateDto.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAIAwwBkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T03:53:43.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ReservationController.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Controllers\\ReservationController.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\Controllers\\ReservationController.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Controllers\\ReservationController.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\Controllers\\ReservationController.cs",
+              "ViewState": "AgIAABcBAAAAAAAAAAAnwCMBAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T03:08:51.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAewCEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T13:11:49.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HotelCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\Hotel\\HotelCreateDto.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\DTOs\\Hotel\\HotelCreateDto.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\Hotel\\HotelCreateDto.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\DTOs\\Hotel\\HotelCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T13:24:48.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HotelModel.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Models\\HotelModel.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\Models\\HotelModel.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Models\\HotelModel.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\Models\\HotelModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T11:04:35.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CommentController.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Controllers\\CommentController.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\Controllers\\CommentController.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Controllers\\CommentController.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\Controllers\\CommentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T14:32:08.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HotelDetailWithRoomsDto.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\HotelDetailWithRoomsDto.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\DTOs\\HotelDetailWithRoomsDto.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\HotelDetailWithRoomsDto.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\DTOs\\HotelDetailWithRoomsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T00:22:55.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RoomListDto.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\RoomListDto.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\DTOs\\RoomListDto.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\RoomListDto.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\DTOs\\RoomListDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T00:23:57.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "HotelRoomDto.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\HotelRoomDto.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\DTOs\\HotelRoomDto.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\HotelRoomDto.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\DTOs\\HotelRoomDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T00:24:57.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AddRoomPropertyDto.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\AddRoomPropertyDto.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\DTOs\\AddRoomPropertyDto.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\AddRoomPropertyDto.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\DTOs\\AddRoomPropertyDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T04:13:03.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CommentDto.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\CommentDto.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\DTOs\\CommentDto.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\CommentDto.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\DTOs\\CommentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T14:13:02.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PropertyDto.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\PropertyDto.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\DTOs\\PropertyDto.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\PropertyDto.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\DTOs\\PropertyDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T04:21:33.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UpdateProfileDto.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\UpdateProfileDto.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\DTOs\\UpdateProfileDto.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\UpdateProfileDto.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\DTOs\\UpdateProfileDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T03:47:41.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ChangePasswordDto.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\ChangePasswordDto.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\DTOs\\ChangePasswordDto.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\ChangePasswordDto.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\DTOs\\ChangePasswordDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T03:53:16.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CreateReservationDto.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\CreateReservationDto.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\DTOs\\CreateReservationDto.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\CreateReservationDto.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\DTOs\\CreateReservationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T03:03:52.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CommentListDto.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\CommentListDto.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\DTOs\\CommentListDto.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\CommentListDto.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\DTOs\\CommentListDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T15:43:02.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "RoomCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\RoomCreateDto.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\DTOs\\RoomCreateDto.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\RoomCreateDto.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\DTOs\\RoomCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T13:09:44.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AddPropFromRoom.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\AddPropFromRoom.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\DTOs\\AddPropFromRoom.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\DTOs\\AddPropFromRoom.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\DTOs\\AddPropFromRoom.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T11:43:28.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "RoomModel.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Models\\RoomModel.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\Models\\RoomModel.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Models\\RoomModel.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\Models\\RoomModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T13:06:54.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Db\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\Db\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Db\\ApiResponse.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\Db\\ApiResponse.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T10:53:13.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "HotelImageModel.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Models\\HotelImageModel.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\Models\\HotelImageModel.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Models\\HotelImageModel.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\Models\\HotelImageModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T13:06:46.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "RoomImageModel.cs",
+              "DocumentMoniker": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Models\\RoomImageModel.cs",
+              "RelativeDocumentMoniker": "VTYS.WebAPI\\Models\\RoomImageModel.cs",
+              "ToolTip": "C:\\Users\\Bat\u0131nay\\Desktop\\vtysproje_son\\vtysproje\\vtysproje_frontend\\VTYS_api\\VTYS\\VTYS.WebAPI\\Models\\RoomImageModel.cs",
+              "RelativeToolTip": "VTYS.WebAPI\\Models\\RoomImageModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T13:06:37.309Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
